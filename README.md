@@ -2,11 +2,13 @@ My Tasks - Android To-Do App
 A clean, minimalist, and modern Android To-Do application built with Kotlin, Jetpack Compose / XML, MVVM Architecture, and Room Database. Designed with a sleek monochrome UI to help you manage your daily tasks effortlessly.
 📱 Screenshots
 <p align="center">
-  <img src=screenshots/Screenshot_20261130_192354.png" width="200"  />
-  <img src="screenshots/create_task.png" width="200" alt="Create Task" />
-  <img src="screenshots/task_list.png" width="200" alt="Task List" />
-  <img src="screenshots/update_task.png" width="200" alt="Update Task" />
-</p>
+ <img width="1280" height="2856" alt="Screenshot_20261130_192354" src="https://github.com/user-attachments/assets/6ed5e299-dd77-435f-8e31-7d31da567a68" />
+ <img width="1280" height="2856" alt="Screenshot_20261130_192402" src="https://github.com/user-attachments/assets/1a59a950-4280-4ccf-94a5-b97f03e6051c" />
+ <img width="1280" height="2856" alt="Screenshot_20261130_192421" src="https://github.com/user-attachments/assets/d2cb4cd8-07fe-4982-a90b-fcf9b40f31ee" />
+<img width="1280" height="2856" alt="Screenshot_20261130_192447" src="https://github.com/user-attachments/assets/6dd15d76-e4f7-43a6-a740-665db54dd8ae" />
+<img width="1280" height="2856" alt="Screenshot_20261130_192504" src="https://github.com/user-attachments/assets/42484bfa-3cfc-48bd-85c3-da2f749aceea" />
+
+
 ✨ Features
 Create Tasks: Quickly add new tasks using a sleek bottom sheet modal (`+ New Task`).
 Read & Track Progress: View all tasks in a clean list with a dynamic counter showing how many tasks are remaining today (`X remaining today`).
