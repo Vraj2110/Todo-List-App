@@ -4,7 +4,9 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -44,7 +46,10 @@ fun TodoListScren(viewModel: TaskViewModel) {
     Scaffold(
         floatingActionButton = {
             ExtendedFloatingActionButton(
-                onClick = { },
+                onClick = {
+                    taskToEdit = null
+                    showEditorDialog = true
+                },
                 shape = RoundedCornerShape(20.dp),
                 containerColor = Color(0xFF212529),
                 contentColor = Color.White,
@@ -86,6 +91,8 @@ fun TodoListScren(viewModel: TaskViewModel) {
                 color = gray
             )
 
+
+            Spacer(modifier = Modifier.height(16.dp))
             if (tasks.isEmpty()) {
                 Box(
                     modifier = Modifier.fillMaxSize(),
@@ -118,6 +125,28 @@ fun TodoListScren(viewModel: TaskViewModel) {
                     }
                 }
             }
+
         }
     }
+    if (showEditorDialog) {
+        TaskEditorDialog(
+            task = taskToEdit,
+            onsave = { newName ->
+                if (taskToEdit == null) {
+                    viewModel.addTask(TaskItem(taskname = newName, isDone = false))
+                } else {
+                    taskToEdit?.let { currentTask ->
+                        viewModel.updateTask(currentTask.copy(taskname = newName))
+                    }
+                }
+                showEditorDialog = false
+                taskToEdit = null
+            },
+            onCancel = {
+                showEditorDialog = false
+                taskToEdit = null
+            }
+        )
+    }
+
 }
