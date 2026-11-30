@@ -2,7 +2,7 @@ My Tasks - Android To-Do App
 A clean, minimalist, and modern Android To-Do application built with Kotlin, Jetpack Compose / XML, MVVM Architecture, and Room Database. Designed with a sleek monochrome UI to help you manage your daily tasks effortlessly.
 📱 Screenshots
 <p align="center">
-  <img src="screenshots/empty_state.png" width="200" alt="Empty State" />
+  <img src=screenshots/Screenshot_20261130_192354.png" width="200"  />
   <img src="screenshots/create_task.png" width="200" alt="Create Task" />
   <img src="screenshots/task_list.png" width="200" alt="Task List" />
   <img src="screenshots/update_task.png" width="200" alt="Update Task" />
