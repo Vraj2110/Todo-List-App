@@ -56,7 +56,7 @@ dependencies {
 
     //Room Dependency
     implementation("androidx.room:room-runtime:2.8.5")
-    ksp("androidx.room:room-compiler:2.5.0")
+    ksp("androidx.room:room-compiler:2.8.5")
     //For Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.3.9")
     //For Extra Iocns
